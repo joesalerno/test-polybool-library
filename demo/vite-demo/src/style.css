@@ -1,0 +1,27 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #0a0a0a;
+  background-color: #f7f7f7;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #f7f7f7 0%, #e6edf5 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
